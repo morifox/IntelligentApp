@@ -1,0 +1,9 @@
+
+# Игнорируем Google файлы
+*.gdoc
+*.gsheet
+*.gslides
+*.gform
+
+# Игнорируем папку drive, где все ссылки
+drive/
